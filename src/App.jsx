@@ -107,7 +107,7 @@ function Celebration({ celebrationKey }) {
 
 function App() {
   const [opened, setOpened] = useState(false);
-  const [musicOn, setMusicOn] = useState(false);
+  // const [musicOn, setMusicOn] = useState(false);
 
    // Celebration Animation
   const [showCelebration, setShowCelebration] = useState(false);
@@ -125,36 +125,36 @@ function App() {
   }, [celebrationKey]);
 
   // Button နှိပ်တိုင်း Animation ပြန်စရန်
-  const startCelebration = () => {
-    setCelebrationKey((prev) => prev + 1);
-  }
-  const toggleMusic = () => {
-    const audio = document.getElementById("bgMusic");
+  // const startCelebration = () => {
+  //   setCelebrationKey((prev) => prev + 1);
+  // }
+  // const toggleMusic = () => {
+  //   const audio = document.getElementById("bgMusic");
 
-    if (musicOn) {
-      audio.pause();
-      setMusicOn(false);
-    } else {
-      audio.play()
-        .then(() => setMusicOn(true))
-        .catch(() => setMusicOn(false));
-    }
-  };
+  //   if (musicOn) {
+  //     audio.pause();
+  //     setMusicOn(false);
+  //   } else {
+  //     audio.play()
+  //       .then(() => setMusicOn(true))
+  //       .catch(() => setMusicOn(false));
+  //   }
+  // };
 
   return (
     <div className="website">
       {showCelebration && (
   <Celebration celebrationKey={celebrationKey} />
 )}
-      <audio id="bgMusic" loop>
+      {/* <audio id="bgMusic" loop>
         <source src="/public/mingalar.mp4" type="audio/mpeg" />
-      </audio>
+      </audio> */}
 
       {/* Music Button */}
-      <button className="music-button" onClick={toggleMusic}>
+      {/* <button className="music-button" onClick={toggleMusic}>
         {musicOn ? <Music2 size={18} /> : <Music size={18} />}
         <span>{musicOn ? "Music On" : "Music Off"}</span>
-      </button>
+      </button> */}
 
       {/* Opening Screen */}
       {!opened && (
