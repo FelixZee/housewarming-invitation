@@ -263,7 +263,7 @@ function App() {
                 <br />
                 ကံဘဲ့စံပြကျေးရွာအုပ်စု၊နတ်စင်စုနေ
                 <br />
-                အလှူဒါယကာ <span style={{ fontWeight: "bold"}}>ဦးမောင်မောင်ဝင်း</span>  + အလှူ ဒါယကာမ  <span style={{ fontWeight: "bold"}}>ဒေါ် နီနီခိုင်</span>
+                အလှူဒါယကာ <span style={{ fontWeight: "bold"}}>ဦးမောင်မောင်ဝင်း</span>  + အလှူ ဒါယကာမ  <span style={{ fontWeight: "bold"}}>ဒေါ် နီနီခိုင်မွန်</span>
                 <br />
                 မိသားစုတို့၏ နေအိမ်တွင်
                 <br />
